@@ -1,13 +1,13 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `RESCENE 리트와 메트` (`studio-project`)
-- **검사 시각**: 2026-12-12T09:20:21.111Z
+- **검사 시각**: 2026-12-12T09:26:28.546Z
 - **결과 요약**: 오류 0건 / 경고 0건 / 안내 3건 / 통과 25건
 
 ## 메타데이터
 - 이름: RESCENE 리트와 메트
 - ID: `com.kakao.talk.theme.rescenelitmet`
-- 버전: 1.1.0
+- 버전: 1.1.1
 - 제작자: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 진단 상세

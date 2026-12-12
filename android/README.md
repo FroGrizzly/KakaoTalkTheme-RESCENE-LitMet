@@ -1,7 +1,7 @@
 # RESCENE 리트와 메트 (Android KakaoTalk Theme)
 
 - Package ID: `com.kakao.talk.theme.rescenelitmet`
-- Version: `1.1.0` (versionCode `110`)
+- Version: `1.1.1` (versionCode `111`)
 - Author: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 빌드 방법
