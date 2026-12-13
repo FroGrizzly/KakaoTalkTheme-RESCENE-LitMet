@@ -2,8 +2,8 @@
   "meta": {
     "name": "RESCENE 리트와 메트",
     "themeId": "com.kakao.talk.theme.rescenelitmet",
-    "version": "1.1.1",
-    "versionCode": 111,
+    "version": "1.1.2",
+    "versionCode": 112,
     "author": "FroGrizzly (KakaoTalk Theme Studio)",
     "url": "https://github.com/FroGrizzly/KakaoTalkTheme-RESCENE-LitMet",
     "styleMode": "light"
@@ -32,10 +32,10 @@
     "receiveBubbleBg": "#1F5546",
     "receiveBubblePressedBg": "#2E7C66",
     "receiveBubbleText": "#FFFFFF",
-    "inputBarBg": "#22305A",
+    "inputBarBg": "#FFFFFF",
     "inputFieldBg": "#FFFFFF",
     "inputText": "#1B2846",
-    "inputAccent": "#F1EFE6",
+    "inputAccent": "#1B2846",
     "passcodeBg": "#F1F1F1",
     "passcodeTitleText": "#1B2846",
     "passcodeBulletEmpty": "#596671",

@@ -26,7 +26,7 @@
     <color name="theme_chatroom_bubble_you_color">#FFFFFF</color>
     <color name="theme_chatroom_bubble_you_text_color">#FFFFFF</color>
     <color name="theme_chatroom_input_bar_color">#1B2846</color>
-    <color name="theme_chatroom_input_bar_background_color">#22305A</color>
+    <color name="theme_chatroom_input_bar_background_color">#FFFFFF</color>
     <color name="theme_chatroom_input_field_color">#FFFFFF</color>
     <color name="theme_chatroom_input_text_color">#1B2846</color>
     <color name="theme_passcode_background_color">#F1F1F1</color>
